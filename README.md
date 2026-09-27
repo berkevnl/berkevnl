@@ -2,14 +2,13 @@
 
 ### 🔍 About Me
 
-I am a first-year **Software Engineering** student focused on building a rock-solid foundation in computer science. My philosophy is to look beyond the surface—I don't just want to use tools; I want to understand the architectural decisions and system logic that make them scale.
+I am a second-year **Software Engineering** student focused on building a rock-solid foundation in computer science. My philosophy is to look beyond the surface—I don't just want to use tools; I want to understand the architectural decisions and system logic that make them scale.
 
 ---
 
 ### 🎯 Current Focus & Learning Path
 
-*   **Python Mastery:** Deepening my knowledge in **Object-Oriented Programming (OOP)**, **Algorithms**, and **Data Structures**.
-*   **Systems Thinking:** Learning **C++** to master low-level programming logic and efficient resource management.
+*   **Programming Skills:** Deepening my knowledge in **Object-Oriented Programming**, **Algorithms**, and **Data Structures**.
 *   **AI Exploration:** Actively experimenting with the latest **AI technologies** and LLM integrations to enhance software workflows.
 
 ---
@@ -18,9 +17,8 @@ I am a first-year **Software Engineering** student focused on building a rock-so
 
 | Category | Skills & Interests |
 | :--- | :--- |
-| **Languages** | Python, C, C++ (Learning) |
+| **Languages** | Python, C, C# |
 | **Specialization** | System Logic, OOP, Data Structures & Algorithms |
-| **Platforms** | Steam Ecosystem, Linux, Git/GitHub |
 | **AI** | LLMs, RAG, Modern AI Tools |
 
 ---
